@@ -1,0 +1,48 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    inline-size: 100%;
+    max-width: 720px;
+}
+
+.pageHeader {
+    margin-block-end: 24px;
+}
+
+.pageHeader h2 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--colors-grey900, #212934);
+}
+
+.pageDescription {
+    margin: 0;
+    font-size: 14px;
+    color: var(--colors-grey700, #4a5768);
+}
+
+.cardInner {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-block-start: 4px;
+}
+
+.feedbackWrapper {
+    margin-block-start: 16px;
+}

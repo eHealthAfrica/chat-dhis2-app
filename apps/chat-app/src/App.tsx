@@ -23,6 +23,8 @@ import { RequireAuthority } from './components/RequireAuthority';
 import { ClimateImportNewPage } from './features/chat/pages/ClimateImportNewPage';
 import { ClimateImportListPage } from './features/chat/pages/ClimateImportListPage';
 import { ClimateSetupPage } from './features/chat/pages/ClimateSetupPage';
+import { TableauSettingsPage } from './features/chat/pages/TableauSettingsPage';
+import { TableauDashboardPage } from './features/chat/pages/TableauDashboardPage';
 
 export type RouteHandle = {
     fullWidth?: boolean;
@@ -95,6 +97,18 @@ const router = createHashRouter([
                                 <ClimateSetupPage />
                             </RequireAuthority>
                         ),
+                    },
+                    {
+                        path: 'settings/tableau',
+                        element: (
+                            <RequireAuthority authority="F_CHAT_ADD_SETTINGS">
+                                <TableauSettingsPage />
+                            </RequireAuthority>
+                        ),
+                    },
+                    {
+                        path: 'dashboard',
+                        element: <TableauDashboardPage />,
                     },
                     {
                         path: 'climate-import',

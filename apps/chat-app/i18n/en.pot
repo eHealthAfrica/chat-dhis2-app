@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-06-17T05:14:49.818Z\n"
-"PO-Revision-Date: 2026-06-17T05:14:49.819Z\n"
+"POT-Creation-Date: 2026-06-19T08:13:42.531Z\n"
+"PO-Revision-Date: 2026-06-19T08:13:42.532Z\n"
 
 msgid "Oops!"
 msgstr "Oops!"
@@ -62,6 +62,9 @@ msgstr "Data Capture"
 msgid "Climate Import"
 msgstr "Climate Import"
 
+msgid "Dashboard"
+msgstr "Dashboard"
+
 msgid "Guides"
 msgstr "Guides"
 
@@ -82,6 +85,9 @@ msgstr "Assessments"
 
 msgid "Climate Setup"
 msgstr "Climate Setup"
+
+msgid "Tableau Setup"
+msgstr "Tableau Setup"
 
 msgid "Failed to load programs."
 msgstr "Failed to load programs."
@@ -1708,6 +1714,67 @@ msgstr "Load file"
 msgid "Review"
 msgstr "Review"
 
+msgid "Open in new tab"
+msgstr "Open in new tab"
+
+msgid "No dashboard configured"
+msgstr "No dashboard configured"
+
+msgid ""
+"A Tableau dashboard URL has not been set up yet. Admins can configure it "
+"under Settings → Tableau Setup."
+msgstr ""
+"A Tableau dashboard URL has not been set up yet. Admins can configure it "
+"under Settings → Tableau Setup."
+
+msgid "Dashboard URL is required"
+msgstr "Dashboard URL is required"
+
+msgid ""
+"Configure a Tableau dashboard URL to display in the Dashboard section for "
+"all users."
+msgstr ""
+"Configure a Tableau dashboard URL to display in the Dashboard section for "
+"all users."
+
+msgid "Failed to load settings"
+msgstr "Failed to load settings"
+
+msgid "Could not load existing Tableau settings."
+msgstr "Could not load existing Tableau settings."
+
+msgid "Dashboard URL"
+msgstr "Dashboard URL"
+
+msgid ""
+"Paste the Tableau share or embed URL. Found under Share → Embed Code or "
+"Copy Link in Tableau."
+msgstr ""
+"Paste the Tableau share or embed URL. Found under Share → Embed Code or "
+"Copy Link in Tableau."
+
+msgid "Display title"
+msgstr "Display title"
+
+msgid "Optional. Shown as the page heading in the Dashboard view."
+msgstr "Optional. Shown as the page heading in the Dashboard view."
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Settings saved"
+msgstr "Settings saved"
+
+msgid ""
+"The Tableau dashboard URL has been saved. Users can now view it in the "
+"Dashboard section."
+msgstr ""
+"The Tableau dashboard URL has been saved. Users can now view it in the "
+"Dashboard section."
+
+msgid "Failed to save settings"
+msgstr "Failed to save settings"
+
 msgctxt "SETTINGS) and confirm the assessment card appears in Data Capture."
 msgid "Log in as a data-capture user (without F_CHAT_ADD"
 msgstr ""
@@ -1721,14 +1788,3 @@ msgid ""
 msgstr ""
 "You need DHIS2 superuser or user-management access to assign authorities, "
 "and the F_CHAT_ADD_SETTINGS authority to manage assessments inside the app."
-
-msgctxt "Application title"
-msgid "__MANIFEST_APP_TITLE"
-msgstr "CHAT – Climate Health Vulnerability Assessment Tool"
-
-msgctxt "Application description"
-msgid "__MANIFEST_APP_DESCRIPTION"
-msgstr ""
-"Climate Health Vulnerability Assessment Tool (CHAT) is a digital tool "
-"developed by eHealth Africa, based on the World Health Organization’s "
-"Checklists"

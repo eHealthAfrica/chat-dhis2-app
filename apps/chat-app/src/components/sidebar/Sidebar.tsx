@@ -85,6 +85,10 @@ export const Sidebar = ({
                         label={i18n.t('Climate Import')}
                         to="/chat/climate-import"
                     />
+                    <SidebarNavLink
+                        label={i18n.t('Dashboard')}
+                        to="/chat/dashboard"
+                    />
                     <SidenavParent
                         label={i18n.t('Guides')}
                         open={guidesOpen}
@@ -121,6 +125,10 @@ export const Sidebar = ({
                             <SidebarNavLink
                                 label={i18n.t('Climate Setup')}
                                 to="/chat/settings/climate-setup"
+                            />
+                            <SidebarNavLink
+                                label={i18n.t('Tableau Setup')}
+                                to="/chat/settings/tableau"
                             />
                         </SidenavParent>
                     )}
